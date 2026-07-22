@@ -1,0 +1,6 @@
+requests
+geopandas
+folium
+pandas
+shapely
+pyproj

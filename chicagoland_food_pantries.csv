@@ -1,0 +1,293 @@
+name,street,city,state,zip,phone,hours,latitude,longitude,geocode_status
+St Joseph Pantry - Addison,330 E. Fullerton Avenue,Addison,IL,60101,630-279-6553,Wednesday 8:30 - 11 AM,41.920140745875,-87.980659065367,census_exact
+Messiah Baptist - Addison,600 S. Villa Avenue,Addison,IL,60101,630-832-3328,1st Friday 8:30 - 9 AM of every month,41.917206924029,-87.973097718446,census_exact
+Parkwood Community Church - Abundant Harvest Food Pantry,350 N. Addison Road,Villa Park,IL,60181,(630) 758-0252,,41.896465541556,-87.988713151353,census_exact
+Itasca Food Pantry,336 West Center Street,Itasca,IL,60143,(630) 607-9943,Saturday 9:00 AM - 11:00 AM,41.97288482975,-88.016908798246,census_exact
+Outreach House Food Pantry,700 Springer Drive,Lombard,IL,60148,(630) 627-2508,"Monday, Wednesday and Friday 9:00 AM - 12:00 PM",41.8516570,-88.0334740,nominatim_fallback
+First Church Of Lombard - PADS,220 S. Main Street,Lombard,IL,60148,630-629-2630,,41.883665616636,-88.018397827987,census_exact
+Cornerstone Faith Community Church,118 First Street,Bloomingdale,IL,60108,(630) 980-9196,Tuesday 3:00 PM - 6:00 PM,,,geocode_failed
+Operation Blessing of Southwest Chicagoland,4901 W 128th Place,Alsip,IL,60803,(708) 597-6326,,41.658595538723,-87.740863655463,census_exact
+W.I.N.G.S MINISTRY - Pilgrim Valley MBC,13432 S. Hamlin Ave.,Robbins,IL,60472,(708) 596-5636,Sunday 12:00 PM - 2:00 PM,41.649021067917,-87.713886695033,census_exact
+APC of Morgan Park Food Pantry,11401 S Vincennes Avenue,Chicago,IL,60643,(773) 881-6900,Monday to Thursday: 10:00 AM to 4:00 PM,41.686621107584,-87.666545933045,census_exact
+Village Pantry - Howatt Fire Station,98th Place,Evergreen Park,IL,60805,(708) 422-8776,Friday 9:30 AM to 1:00 PM,41.7145048,-87.6893561,nominatim_fallback
+Redeeming Grace Church Food Pantry,11801 S.Sangamon Street,Chicago,IL,60643,(773) 995-7721,,41.679520965306,-87.645543132538,census_exact
+Redeemer’s Little Free Pantry,4955 W 158th Street,Oak Forest,IL,60452,(708) 687-2432,Saturday 7:00 AM - 7:00 PM,41.604968929182,-87.740331299123,census_nonexact
+W.I.N.G.S MINISTRY - Bel-aire Park MBC,15447 Troy Ave.,Markham,IL,60428,(708) 331-1966,Wednesday 1:30 PM - 3:30 PM Saturday 1:00 PM - 3:00 PM,41.60911845938,-87.693265245021,census_exact
+St. Margaret Of Scotland Church Food Pantry - St Vincent DePaul Socity (SVDP),9830 S. Vincennes Ave.,Chicago,IL,60643,(773) 779-5151,Saturday 10:00 AM - 12:00 PM,41.715312512612,-87.652940084396,census_exact
+Bethel HR Food Pantry and HR Soup Kitchen,15100 Page Ave,Harvey,IL,60426,(708) 333-4111,,41.615295897545,-87.659661404807,census_exact
+First Baptist Church Amboy Pantry,24 N Mason,Amboy,IL,61310,(815) 857-2682,The First Baptist Church sponsors a food pantry which is available to needy people in our community. It is open from 9:00 AM - Noon the first and third Saturday of each month,41.715437638143,-89.329434488928,census_nonexact
+Community Food Pantry Dixon,2001 W. 4th Street,Dixon,IL,61021,(815) 288-4848,"Monday, Wednesday, Friday 1:00 PM - 3:00 PM",41.83378476311,-89.504046261142,census_exact
+Mendota Area Christian Pantry,918 Main St,Mendota,IL,61342,815-538-2211,Wednesdays and Fridays 9:00 AM until 11:00 AM,41.550467239213,-89.118538498278,census_exact
+Lifeline and Self-Help Project,201 N  3rd Street,Oregon,IL,61061,(815) 732-7891,Tuesday 9:30 AM - 12:00 PM Friday 1:30 PM - 4:30 PM Closed holidays Saturday Clothing Sales Only 9:30 AM - 12:30 PM Lifeline in Oregon IL,42.015936079383,-89.331102234812,census_exact
+Polo Lifeline Food Pantry,113 N Green Ave.,Polo,IL,61064,(815) 946-2552,Tuesday and Saturday 9:00 AM - 11:30 AM,41.987108718087,-89.576320307919,census_exact
+Loaves and Fishes Food Pantry,409 W. Brayton Road,Mount Morris,IL,61054,(815) 734-4573,The 1st and 3rd Thursday of the month 4:30 PM - 7:00 PM The 2nd and 4th Monday of the month 2:00 PM - 4:30 PM,42.044865925523,-89.439423094723,census_exact
+The Sharing Center Food Pantry,25700 Wilmot Rd,Trevor,WI,53179,(262) 298-5535,,42.513451890793,-88.116343350276,census_exact
+Rahmah Food Pantry,134 W Monaville Rd,Lake Villa,IL,60046,(773) 501-4479,Every Friday after Juma Prayers.Saturday 12:00 PM - 2:00 PM,42.398113379223,-88.080756478211,census_exact
+Round Lake Church Of God,1202 Cedar Lake Road,Round Lake Beach,IL,60073,(224) 358-9627,Every other Tuesday of the month 11:00 AM - 1:00 PM,42.369268566766,-88.0898618679,census_nonexact
+Westosha Lakes Helping Hands,24823 74th Street,Salem,WI,53168,262-843-1948,,42.569187760787,-88.109558548145,census_exact
+Avon Cares Food Pantry,319 Nippersink Rd.,Round Lake,IL,60073,(847) 912-9278,"Monday, Wednesday and Friday 9 AM - 12:45 PM Lunch and restocking from 11:30 - 1:00 PM",42.352692796108,-88.091961041825,census_exact
+St. Edna Catholic Church Pantry,2525 N Arlington Heights Road,Arlington Heights,IL,60004,(847) 398-3362,,42.121840097022,-87.980307875479,census_exact
+JOURNEYS - The Road Home,1140 E. Northwest Hwy.,Palatine,IL,60074,(847) 963-9163,Monday through Friday (closed on major holidays)9:00 AM - 4:00 PM,42.09867325799,-88.015471239576,census_exact
+All Saints Lutheran Church Food Pantry,1585 N Rand Road,Palatine,IL,60074,(847) 776-9500,"Thursday 4:00 PM - 6:00 PM Saturday 9:00 AM - NOONMobile food pantry 4:00 PM - 5:00 PM Tuesdays, check Facebook for details",42.13815294416,-88.02032304016,census_exact
+Cambridge Pantry IL,125 NorthEast Street,Cambridge,IL,61238,(309) 945-5426,The 3rd Monday of the month 9:00 AM - 10:00 AM The preceding Sunday 3:00 PM - 5:00 PM,,,geocode_failed
+Marie Wilkinson Food Pantry,834 N Highland Ave,Aurora,IL,60506,(630) 897-5431,"Friday 2:00 PM - 4:00 PM For over 50 years, the Marie Wilkinson Food Pantry has been dedicated to providing low income families and individuals with food and clothing in an effo...",41.773098167231,-88.329353842788,census_exact
+Village Baptist Church Food Pantry,515 S. Frontenac Street,Aurora,IL,60504,(630) 851-4120,The 2nd and 4th Friday of the month 9:30 AM - 11:00 AM,41.7606813,-88.2272969,nominatim_fallback
+Sandwich Board,218 E. Benton Street,Aurora,IL,60505,630-897-7283,,41.754352194341,-88.313623742844,census_exact
+Salvation Army Aurora Corps Community Center,437 E. Galena Boulevard,Aurora,IL,60505,(630) 897-7265,Tuesday and Thursday 10:00 AM - 12:00 PM,41.754792903928,-88.308738869123,census_exact
+Pads Transitional Living Center,659 S. River Street,Aurora,IL,60506,630-897-2165,"Tuesday, Wednesday and Thursday 9 AM - 5 PM, Saturday and Sunday 11 AM - 4 PM",41.746598662048,-88.329007404446,census_exact
+Fox Valley Hispanic Seventh-day Adventist Pantry,505 E. New York Street,Aurora,IL,60505,630-898-0410,Wednesday 6 - 8 PM,41.755247570783,-88.306710703123,census_exact
+Marie Wilkinson Community Food Pantry,901 E. Galena Blvd,Aurora,IL,60505,630.897.5431,Hours are Saturday. 9:30 - 11 AM,41.752091021729,-88.294203932552,census_exact
+Aurora Interfaith Pet Pantry and Food Pantry,1110 Jericho Road,Aurora,IL,60507,(630) 897-2127,Every third Wednesday of the month 10:00 AM to 2:00 PM,41.744925120555,-88.342075447349,census_nonexact
+Two Rivers Head Start Aurora,1661 Landmark Road,Aurora,IL,60506,630-264-1444,"Monday and Thursday 9:00 AM - 11:00 AM and 2:00 PM - 4:00 PM, Friday 9:00 PM - 11:00 AM",41.789335154641,-88.341159815777,census_exact
+Aurora Area Interfaith Choice Food Pantry,1110 Jericho Road,Aurora,IL,60506,(630) 897-2127,"Wednesday & Friday 8:00 AM - 3:00 PM Monday, Tuesday & Thursday 2:00 - 3:00 PM",41.744925120555,-88.342075447349,census_exact
+Project Hope,320 East Franklin Street,Barrington,IL,60010,(847) 381-5721,Monday - Friday 9:00 AM - 3:00 PM,42.155698423073,-88.13276709739,census_nonexact
+Cuba Township Fresh Market and Pantry,28000 West Cuba Road,Barrington,IL,60010,847-381-1924,Monday - Friday 9:00 AM - 4:00 PM,42.176236381606,-88.184008655983,census_exact
+Willow Creek Community Church Care Center,67 East Algonquin Road,South Barrington,IL,60010,(224) 512-2600,,,,geocode_failed
+Fish Pantry Of Carpentersville,150 S. Kennedy Dr;,Carpentersville,IL,60110,(847) 428-4357,"Monday, Wednesday, Friday: 10:00 AM to 12:00 Noon Wednesday Evening: 6:00 PM to 7:15 PM",42.116702091824,-88.257995723593,census_exact
+Cary Grove Food Pantry,8901 S. Cary-Algonquin Road,Cary,IL,60013,(847) 516-3602,Tuesday and Thursday 4:00 AM - 6:00 PM 1st and 3rd Saturday 8:30 AM - 10:30 AM Closed all federal holidays,,,geocode_failed
+Life Changers International Church food pantry at Hoffman Estates Campus,2500 Beverly Road,Hoffman Estates,IL,60192,(847) 645-9100,Fridays 12:00 PM - 2:00 PM,42.06741594594,-88.223568661549,census_exact
+Batavia Interfaith Food Pantry and Clothes Closet,100 Flinn Street,Batavia,IL,60510,(630) 879-3784,Tuesday 8:30 AM - 12:00 PM Wednesday 8:30 AM - 12:00 PM and 6:00 PM - 7:30 PM Thursday 8:30 AM - 12:00 PM and 6:00 PM - 7:30 PM Friday 8:30 AM - 12:00 PM Cl,41.847119593296,-88.308883201912,census_nonexact
+Assisi Homes Batavia Apartments,1259 E. Wilson Street,Batavia,IL,60510,630-879-3117,"Monday Noon - 2 PM, Wednesday 6 - 8 PM, Friday 11 AM - 1 PM",41.853490537976,-88.280906301493,census_exact
+Northern Illinois Food Bank,273 Dearborn Court,Geneva,IL,60134,(630) 443-6910,,41.888557717042,-88.26892783323,census_exact
+Our Lady Of Humility Food Pantry,10655 Wadsworth Road,Beach Park,IL,60099,(847) 872-8778,Tuesday and Wednesday 9:00 AM - 10:30 AM,42.430129670381,-87.838375472512,census_nonexact
+Leyden Family Services - Food Pantry,10001 W Grand Ave,Franklin Park,IL,60131,(847) 455-5688,"Of Distribution:Monday, Tuesday, Wednesday, & Friday 12:00 PM 4:00 PM Eligibility:Leyden & Maine Township residents onlyContact the Food Pantry if you need more information",41.929947775223,-87.875026421193,census_nonexact
+Leyden Community Food Pantry,2501 N. Mannheim Road,Franklin Park,IL,60131,(847) 455-8616,,41.924435851301,-87.884365596049,census_exact
+Catholic Charities - West Suburban Food Pantry,1400 S Austin Boulevard,Cicero,IL,60804,(708) 222-1491,Monday 9:30 - 11:00 AM and 12:30 - 4:00 PM Tuesday 9:30 AM - 11 AM and 12:30 - 2:00 PM Thursday 2:00 PM - 6:00 PM,41.86175083038,-87.774104231552,census_exact
+CBS Food Pantry at Gethsemane Lutheran Church,1937 S 50th Avenue,Cicero,IL,60804,(708) 863-4913,Tuesday: 2:00 PM to 5:30 PM Food Pantry,41.854282805726,-87.749194850061,census_exact
+Greater Chicago Food Depository,4100 W Ann Lurie Place,Chicago,IL,60632,(773) 247-3663,,41.8173168,-87.7268735,nominatim_fallback
+Share Food Share Love Food Pantry,9030 Brookfield Ave,Brookfield,IL,60513,(630) 347-5390,,41.821544561401,-87.847420971834,census_exact
+Catholic Charities St. Blase - Food Pantry,7438 W 61st Pl,Summit Argo,IL,60501,(708) 563-2407,"Monday, Thursday and Friday 9:00 AM - 11:30 AM and 1:00 PM - 3:30 PM",41.779963235011,-87.806596699978,census_exact
+Beyond Hunger Food Pantry,848 Lake Street,Oak Park,IL,60301,(708) 386-1324,Saturdays: 9:00 AM - 12:00 PM Wednesdays: 3:30 PM - 5:30 PM,41.888743186131,-87.796433653545,census_exact
+Bloomingdale Township Food Pantry,123 Rosedale Avenue,Roselle,IL,60172,(630) 529-9993,,41.9687683,-88.0883679,nominatim_fallback
+Hands of Hope - Evangel Church Hanover Park,5700 Bartels Road,Hanover Park,IL,60133,(630) 671-1570,Tuesday 4:00 AM - 7:00 PM,41.98206364126,-88.129720077262,census_exact
+Interfaith Pantry - Wheaton,345 S. President Street,Carol Stream,IL,60188,(630) 665-6426,"Monday and Wednesday 9:00 AM - 12:00 PM Tuesday - Thursday 12:00 PM - 3:00 PM Only serves Carol Stream residents, must have a photo id, current utility bill showing address and...",41.89454837857,-88.092005298252,census_exact
+Wayne Township Pantry,27 W 031 North Avenue,West Chicago,IL,60185,(630) 231-7173,Wednesday 10:00 AM - 1:45 PM,41.90716895976,-88.147175179957,census_nonexact
+St Vincent De Paul - St Marcelline Church,820 S. Springinsguth Road,Schaumburg,IL,60193,847-524-9676,"Monday, Tuesday, Thursday and Friday 1 - 3 PM",42.010852446866,-88.119291705566,census_exact
+Bolingbrook 7th Day Adventist Food Pantry,301 East Boughton Road,Bolingbrook,IL,60440,(630) 739-1038,Sunday following the first Wednesday of the month 10:30 AM - 2:00 PM,41.714165970742,-88.059850986874,census_exact
+Liberty Temple Food Pantry Pop UP,378 Commons Drive,Bolingbrook,IL,60440,(630) 783-1600,1:00 PM - 3:00 PM While supplies last! Volunteer:Email bolingbrookliberty@gmail.com with a contact name and phone,41.688076528203,-88.065854132328,census_exact
+Liberty Temple of Bolingbrook,378 Commons Drive,Bolingbrook,IL,60445,(630) 783-1600,,41.688076528203,-88.065854132328,census_nonexact
+Lemont Open Food Pantry - Lemont United Methodist Church,25 West Custer,Lemont,IL,60439,(630) 257-5210,Tuesday - Thursday 9:30 AM - 12:30 PM,41.670101390003,-88.006088332347,census_nonexact
+West Surburban Community Pantry,6809  Hobson Valley Drive,Woodridge,IL,60517,(630) 512-9921,"Tuesday, Thursday, Saturday 8:30 AM to 11:30 AM Tuesday 1:30 PM to 3:30 PM Thursday 5:30 PM to 7:30 PM Monday bread/produce ONLY 10 AM to 12 PM Must provide current utili",41.762605473203,-88.068441743832,census_exact
+Lemont Open Pantry at Bethany Lutheran Church,500 Lemont Street,Lemont,IL,60439,(630) 257-7953,"Tuesday - Thursdays from 9:30 AM - 12:30 PM Donations Drop off hours:Non - perishable, non - expired items at the church office Tuesday - Thursday from 9:30 AM - 12:30 PM",41.671743597599,-87.998910182065,census_exact
+Plainfield Area Interfaith Food Pantry,22525 W. Lockport St.,Plainfield,IL,60544,815-439-8394,"Saturday 9 - 11 AM, Tuesday 8:30 - 11 AM",41.608922975372,-88.166798041221,census_exact
+Loaves & Fishes Community Services Food Pantry,1871 High Grove Lane,Naperville,IL,60540,(630) 355-3663,,41.776198699037,-88.201596895051,census_exact
+First Baptist Church Pantry,800 Thornton,Lockport,IL,60441,815-726-1274,Sunday after Church Noon - 2 PM,41.597437513182,-88.041774040903,census_nonexact
+Faith Baptist Church,1280 Armour Dr.,Bourbonnais,IL,60914,815-933-9400,2nd Thursday 2 PM - 3:30 PM,41.16255098722,-87.862773645994,census_nonexact
+Salvation Army - Kankakee,148 N. Harrison Avenue,Kankakee,IL,60901,(815) 933-8421,Monday - Friday 12:00 PM to 1:00 PM On Monday - Friday 1:30p to 2:30p there is a food give - away in our gym. (Bring bags or boxes).Emergency food boxes are available to those w...,41.120499107633,-87.85951436745,census_exact
+Kankakee County Community Service,657 E. Court Street,Kankakee,IL,60901,(815) 933-7883,,41.119671495257,-87.857514289026,census_exact
+Merchant Street Food Pantry,196 S. Harrison Ave.,Kankakee,IL,60901,(815) 304-4990,Saturday 10:30 AM to 2:30 PM,41.11860838521,-87.859861066703,census_exact
+Center Of Hope,395 N Schuyler Ave,Kankakee,IL,60901,(815) 937-4277,"Monday, Tuesday, Wednesday 9:30 AM - 1:30 PM",41.124091136872,-87.86326882405,census_exact
+Manteno Food Pantry,205 N Locust Street,Manteno,IL,60950,(815) 468-6818,1st & 3rd Wednesday of the month 8:00 AM to 10:00 AM,41.250775194702,-87.83182120265,census_exact
+Coal City Food Pantry,6805 E. McArdle Road,Coal City,IL,60416,(815) 634-8670,Monday 9:00 AM - 11 AM Thursday 1:00 PM - 3:00 PM,41.294883478239,-88.288728897932,census_exact
+We Care Of Grundy County,530 Bedford Rd.,Morris,IL,60450,815-942-6389,Monday through Wednesday and Friday 8:30 AM - 11:15 PM and 1:00 PM - 3:00 PM ThursdayPantry is open until 5:00 PM Closed holidays,41.371921163728,-88.430884203781,census_exact
+Mission Bible Church,412 N. Wabena Avenue,Minooka,IL,60447,(815) 467-2205,1st and 3rd Wednesday 11:00 PM - 1:00 PM,41.460690637577,-88.261642787636,census_exact
+Lebanon District Laymen Ministry,402 Singleton Place,Joliet,IL,60436,815-723-9445,4th Saturday 9 - 11 AM and emergencies,41.498313941616,-88.091607972552,census_exact
+Christian Life Center,114 Channahon Street,Shorewood,IL,60404,815-725-7729,4th Saturday Noon - 3 PM,41.519177559443,-88.198280244439,census_exact
+Hillside Food Pantry at Immanuel Lutheran Church,2317 S. Wolf Rd.,Hillside,IL,60162,(708) 562-5590,Every 2nd Saturday of the month 11:00 AM - 12:30 PM,41.845994351019,-87.901220361407,census_exact
+HCS Family Services Food Pantry - Memorial Hall,19 E. Chicago Ave.,Hinsdale,IL,60521,(630) 323-2500,,41.80371592257,-87.92888279701,census_exact
+"St. Vincent de Paul, St. Mary Conference Food Pantry",10 N. Buffalo Grove Rd.,Buffalo Grove,IL,60089,(847) 541-1450,"Open on the third Saturday of the month from 8:00 AM until 10:00 AM Beginning 8/1/2026, they will be open on the first and third Saturdays of the month from 8:00 AM until 10:00 AM",42.153672907864,-87.962304440459,census_nonexact
+St Mary of Vernon - PADS,236 US Highway 45,Indian Creek,IL,60061,(847) 362-1005,,42.228873121159,-87.979470863183,census_exact
+Santa Maria del Popolo - St. Vincent de Paul Society Food Pantry,40 N. Seymour Avenue,Mundelein,IL,60060,(847) 949-8300,Tuesday 10:30 AM to 12:00 PM Thursday 5:00 PM to 6:00 PM Saturday 10:30 AM to 12:00 PM,42.263557423929,-88.002758183782,census_exact
+Bread Of Life Soup Kitchen and Food Pantry,103 S. Maple Street,Stillman Valley,IL,61084,815-645-8872,,42.106961104364,-89.177184608163,census_exact
+St Elizabeth's Center Food Pantry,1505 S. Main Street,Rockford,IL,61102,(815) 965-6993,Monday - Thursday 1:00 PM - 2:30 PM Friday 9:30 AM - 10:30 AM Soup Kitchen Hours:Tuesday and Wednesday 11:00 AM - 12:30 PM Clothes Closet Hours:Tuesday and Thursday 9:00 AM - 11...,42.256830131229,-89.101596425306,census_exact
+German Valley Food Pantry,65 State Street,German Valley,IL,61039,(815) 238-8058,Of Distribution: 1st and 3rd Wednesday of the month from 10:00 AM to 11:00 AM,42.2143273,-89.4748429,nominatim_fallback
+Berean Baptist Church Pantry,5626 Safford Road,Rockford,IL,61101,(815) 962-4661,,42.302521101393,-89.147843927893,census_exact
+The Salvation Army Social Service Office and Food Pantry,520 Hollister Avenue,Rockford,IL,61104,(815) 972-1135,Monday thru Friday (by appointment only) 9:00 AM to 3:00 PM Wednesday 4:00 PM to 6:00 PM (by appointment only).Appointments:Must make an appointment by calling 815 - 972 - 1135...,42.26235660867,-89.056145420403,census_nonexact
+Belvidere Boone County Food Pantry,200 South Fifth Street,Capron,IL,61012,(815) 569-1571,"Tuesday 8:00 AM - 2:30 PM Emergency Monday, Tuesday, Thursday, Friday 8:00 AM - 3:00 PM Closed on Wednesday closed all legal holidays",42.398272719671,-88.742038393181,census_nonexact
+Sharon WI Food Pantry,125 Pearl St,Sharon,WI,53585,(262) 736-9286,,42.502471609984,-88.724171855184,census_exact
+Big Foot Emergency Food Pantry at Immanuel United Church,111 Freemont Street,Walworth,WI,53184,(262) 215-4458,,42.530949694644,-88.60143574496,census_nonexact
+Life Church Food Pantry,5910 Elevator Road,Roscoe,IL,61073,(815) 623-7625,Tuesdays 9:00 AM - 11:00 AM,42.427771632257,-89.001554436842,census_exact
+M.O.R.E.Center Food Pantry,829 Greenlee Street,Marengo,IL,60152,(815) 568-7950,,42.251510905851,-88.596687991536,census_exact
+St Vincent de Paul Society of South Beloit - St Peter's Church,325 Oak Grove Ave.,South Beloit,IL,61080,(815) 528-3400,1st Wednesday of the month (except on holidays)5:00 PM - 5:30 PM,42.487732522821,-89.041265858438,census_exact
+Delavan United Methodist Church Food Pantry,213 S. Second St.,Delavan,WI,53115,262-728-3644,"Wednesdays 9:00 AM - 12:00 PM and 1:00 PM - 3:00 PM No requirements - just sign your name, address & phone no",42.630951283032,-88.646795079039,census_exact
+God's Glory Food Pantry at Total Faith Community Church,1250 South Perryville Rd,Rockford,IL,61108,(815) 824-4459,3rd Saturday of the month 12:00 PM - 2:00 PM May be closed,42.256509759492,-88.97998240294,census_exact
+Willow Creek Care Center,"900 Prince Crossing Road, West",West Chicago,IL,60185,6302219500,,41.900366659968,-88.184764423352,census_nonexact
+Church Of Christ Food Pantry,350 E. James Avenue,West Chicago,IL,60185,630-231-2062,,41.8954994,-88.1482892,nominatim_fallback
+Feeding Northwest DuPage Resurrection,30W350 Army Trail Road,Wayne,IL,60184,630-289-2510,"Monday and Thursday 10 AM - 1 PM, Tuesday 1 - 4:30 PM, Saturday 8 AM - Noon",,,geocode_failed
+Highpoint Church Cares at Wheaton - Food Market Pantry,1310 N Main St,Wheaton,IL,60187,(630) 543-0923,,41.878504798404,-88.106843057032,census_exact
+Food For Greater Elgin,1553 Commerce Drive,Elgin,IL,60123,(847) 931-9330,Monday/Lunes 5:30 PM - 8:00 PM Tuesday/Martes 9:00 AM - 11:00 AM Wednesday/Miercoles 11:00 AM - 1:00 PM Thursday/Jueves 5:30 PM - 8:00 PM Friday/Viernes 12:00 PM - 1:00 PM FOR S...,42.072195433857,-88.29537317581,census_exact
+Two Rivers Head Start Elgin,418 Airport Road,Elgin,IL,60123,(847) 717-6048,Tuesday 1:00 PM - 3:30 PM Wednesday 1:00 PM - 3:30 PM Thursday 9:00 PM - 12:00 PM; 1:00 PM - 3:30 PM,42.070364532521,-88.28857755991,census_exact
+Bethesda C.O.G.I.C.,454 Hickory Place,Elgin,IL,60120,847-888-2209,Thursday Noon - 2 PM,42.044385948934,-88.272923352886,census_exact
+Salvation Army - Elgin,316 Douglas Ave,Elgin,IL,60120,(847) 741-2304,Saturday 9:30 AM - 11:30 AM,42.043169253581,-88.284014192231,census_exact
+Salvation Army - Crystal Lake,290 W. Crystal Lake Ave,Crystal Lake,IL,60014,815-455-2769,Monday - Friday 8:30 AM - 4 PM,42.241063420005,-88.331698918344,census_exact
+Crystal Lake Food Pantry,257 King Street,Crystal Lake,IL,60014,(815) 455-0961,,42.233721588383,-88.336777441326,census_exact
+Faith Acres Foundation Food Pantry,120 W Dowell Rd,McHenry,IL,60051,(815) 669-0188,,42.297232392835,-88.200010421078,census_exact
+Northern Illinois Food Bank - Joliet,171 S Larkin Ave,Joliet,IL,60436,(815) 846-1041,,41.519525257602,-88.124618804282,census_exact
+Fellowship Bible - Joliet,122 Morris Street,Joliet,IL,60436,(815) 727-1530,,41.520364205174,-88.12216857852,census_exact
+Warren Sharpe Community Center - Food Pantry,454 S. Joliet Street,Joliet,IL,60436,(815) 722-2727,,41.515342152523,-88.0839649809,census_exact
+Common Pantry,3744 N. Damen Avenue,Chicago,IL,60618,(773) 327-0553,Wednesday 1:00 PM - 4:00 PM 6:00 PM - 8:00 PM,41.949651409147,-87.678707118514,census_exact
+Lakeview Pantry Sheridan,3945 N Sheridan,Chicago,IL,60613,(773) 525-1777,,41.954118724761,-87.654455396743,census_nonexact
+Catholic Charities Food Pantry at St. Sabina Parish,1120 W 79th Street,Chicago,IL,60620,(773) 846-3018,"Monday, Tuesday, Thursday & Friday: 9:30 AM to 11:30 AM and 1:30 PM to 3:00 PM Wednesday: 9:30 AM to 11:30 AM and 1:30 PM to 4:45 PM",41.750574150604,-87.652149875181,census_exact
+Cornerstone Community Outreach Transitional Shelter for Homeless Families,4628 North Clifton Avenue,Chicago,IL,60640,(773) 271-8163,,41.965877244264,-87.658938305131,census_exact
+Life Changers International Church food pantry at Chicago Campus,1337 W 15th St,Chicago,IL,60608,(847) 645-9100,Thursdays 12:00 PM - 2:00 PM,41.861500921506,-87.659893357514,census_exact
+Breakthrough Ministries Fresh Market Food Pantry,3334 W Carroll Avenue,Chicago,IL,60624,(872) 444-8260,,41.887532050329,-87.709741738074,census_exact
+Ravenswood Community Services,4550 N. Hermitage Ave.,Chicago,IL,60640,(773) 769-0282,Tuesday 5:30 PM - 7:30 PM Entrance at 4550 N Hermitage Ave.Community Kitchen Hours:Tuesday 5:30 PM - 7:30 PM Entrance at 1757 W. Wilson AveMarket Pantry Hours:The second Saturda...,41.964299496979,-87.672563814413,census_exact
+Centro Comunitario Juan Diego Food Pantry,8812 S Commercial Avenue,Chicago,IL,60617,(773) 731-0109,Fridays 9:00 AM to 12:00 PM,41.735289151981,-87.551461543892,census_exact
+Chicago Hope Food Pantry / Grocery Distribution,2505 N Kedzie Boulevard,Chicago,IL,60647,(773) 499-9763,Monday: 4:00 PM to 6:00 PM Thursday: 10:00 AM to 12:00 PM,41.926451226649,-87.707192196681,census_exact
+Canaan Baptist Church Food Ministry / Food Pantry,6659 S Harvard Avenue,Chicago,IL,60621,(773) 783-4509,"Wednesday: 10:00 AM to 11:00 AM, 12:00 PM to 1:00 PM Thursday: 12:00 PM to 1:00 PM, 6:00 PM to 8:00 PM Sunday: 9:00 AM to 10:00 AM, 10:45 AM to 11:45 AM",41.773412460339,-87.633183546763,census_exact
+Casa Catalina Food Pantry - Catholic Charities,4537 S Ashland Avenue,Chicago,IL,60609,(773) 376-9425,"Tuesday: 9:30 AM to 11:30 AM, 1:00 PM to 3:00 PM Wednesday: 1:00 PM to 5:30 PM Thursday: 9:00 AM to 3:00 PM",41.811543804435,-87.664971977111,census_exact
+Care For Friends,530 W. Fullerton Parkway,Chicago,IL,60614,773-932-1010,"Monday, Thursday, Saturday 10:30 AM - 1:00 PM",41.925605539647,-87.642670247101,census_exact
+Howard Area Community Center,7648 N Paulina Street,Chicago,IL,60626,(773) 262-6622,Monday 2:00 PM - 4:00 PM Wednesday 10:00 AM - 12:00 PM,42.020264541851,-87.673164673296,census_exact
+Chicago Food Pantry,6525 N. Clark Street,Chicago,IL,60626,(773) 761-6689,Saturday 9:00 AM - 11:00 PM,42.000346865602,-87.671297742969,census_exact
+Marillac Food Pantry,2859 W. Jackson Ave.,Chicago,IL,60612,(773) 584-4539,Monday 11:00 AM - 1:30 PM Wednesday 3:00 PM - 6:00 PM Friday 10:00 AM - 12:30 PM Wait time is 30 - 90 minutes. Enter by the Francisco's door,41.877357854609,-87.698014967699,census_nonexact
+St. Paul & the Redeemer,4945 S. Dorchester Ave.,Chicago,IL,60615,(773) 624-3185,Wednesday 3 :30 PM - 5:30 PM Free parking in lot,41.805232750456,-87.591824771514,census_exact
+FCHN Feed Clothe and Help The Needy,1234 W. 59th Street,Chicago,IL,60636,(773) 436-8277,Monday Noon time hot lunch in the dining roomWednesday Noon time hot lunch in the dining roomFriday Noon time hot lunch in the dining roomDonation:,41.786923459191,-87.656094062006,census_exact
+Breakthrough Urban Ministries,3330 West Carroll Street,Chicago,IL,60612,773 722-7440,Tuesday 3 - 7 PM Thursday 10 - 2 PM Saturday 10 - 2 PM,41.887533233854,-87.709655340392,census_nonexact
+W.I.N.G.S MINISTRY - The Lord's Way Missionary Baptist Church,1250 E. 75th St.,Chicago,IL,60619,(773) 493-1111,Wednesday 12:00 PM - 7:00 PM,41.75875346058,-87.593748461034,census_exact
+W.I.N.G.S MINISTRY - Anointed Word Assembly Outreach Ministry NFP,2424 West 69th Street,Chicago,IL,60629,(630) 776-8292,Thursday 2:00 PM - 4:00 PM Saturday 2:00 PM - 4:00 PM,41.768374463949,-87.684422559398,census_exact
+W.I.N.G.S MINISTRY - King of Glory Tabernacle C.O.G.I.C.,2314 E. 83rd St.,Chicago,IL,60617,,Thursday 9:00 AM - 12:00 PM Tuesday 9:00 AM - 12:00 PM,41.744492928132,-87.56795239162,census_exact
+RCDC Health & Education Center,11409 S. Michigan Ave.,Chicago,IL,60628,(773) 840-4563,"Monday - Wednesday 9:00 AM - 1:00 PM Regular HoursThursday 3:00 PM - 5:00 PM Requirement: Valid photo ID that shows your home address. RCDC serves 60627, 60628 and 60827 zip code",41.686535081067,-87.620803010789,census_exact
+Carey AME Temple Church Food Pantry,7157 S Greenwood Avenue,Chicago,IL,60619,(773) 324-7766,Wednesday 10:00 AM - 12:00 PM,41.764885882842,-87.598169855009,census_exact
+Care for Real Food Pantry,5341 N Sheridan Road,Chicago,IL,60640,(773) 769-6182,,41.979492945946,-87.654990653241,census_exact
+St Mark United Methodist Church,8441 S. St. Lawrence Ave,Chicago,IL,60619,(773) 846-2992,,41.741039022392,-87.609716755911,census_exact
+Brave Space Alliance,1515 E 52nd Place,Chicago,IL,60615,(872) 333-5199,"Friday 12:00 PM to 3:00 PM(Coming May 2021) - 1515 E 52nd Place, 3rd Floor Hours:",41.799966861827,-87.588900442913,census_exact
+Benton House Over 21 Committee Food Pantry,3052 S Gratten Avenue,Chicago,IL,60608,(773) 927-6420,Monday to Thursday: 9:00 AM to 5:00 PM,41.839237694724,-87.654337683745,census_exact
+Back to God Church Food Pantry,7326 S Racine Avenue,Chicago,IL,60636,(773) 224-7083,Tuesday & Wednesday: 8:45 AM to 1:30 PM,41.760675118882,-87.654072102607,census_exact
+Respond Now Food Pantry,1439 Emerald Avenue,Chicago Heights,IL,60411,(708) 755-4357,,41.505520389361,-87.634801363266,census_exact
+Bloom Township Food Pantry,425 South Halsted Street,Chicago Heights,IL,60411,(708) 543-2555,Monday: 3:00 PM to 7:00 PM Wednesday: 10:00 AM to 2:00 p,41.52378862295,-87.635652679956,census_exact
+Alicias House Food Pantry,17 Paulsen Ave.,Chicago Heights,IL,60411,(708) 946-3002,Tuesday 9:00 AM - 11:00 AM,41.490742369247,-87.635705723153,census_exact
+Little Birds of the Fields Food Pantry,22132 Torrence Ave,Sauk Village,IL,60411,(708) 825-7026,"Wednesday 12:00 PM to 2:00 PM, or until they run out of food",41.48798776854,-87.558100797023,census_exact
+Emmanuel CRC,22515 Torrence Ave.,Sauk Village,IL,60411,(708) 758-3343,,41.481014153215,-87.557876704674,census_exact
+Bible Church of Reconciliation Food Pantry,16299 Wallace Street,Harvey,IL,60426,(708) 331-4009,Every Thursday from 1:00 PM to 3:00 PM,41.593720491048,-87.630285165974,census_exact
+Hazel Crest Community UMC - Food Pantry,17050 S California Ave.,Hazel Crest,IL,60429,(708) 335-4500,Wednesday 10:00 AM - 12:00 PM,41.580285726384,-87.684865858838,census_nonexact
+Restoration Ministries Food Pantry,253 E 159th Street,Harvey,IL,60426,(708) 333-3370,"Saturday 9:30 AM - 11:30 AM Serving: Residents of Harvey, Phoenix and Dixmoor (60426)(Closed on the 5th Saturday of the month",41.600947490441,-87.641926773969,census_exact
+Notre Fame Parish Food Pantry and Delivery Program,64 Norfolk,Clarendon Hills,IL,60514,(630) 207-2706,,41.80075706926,-87.951880882834,census_nonexact
+Peoples Resource Center Southeast,201 S Naperville Road,Wheaton,IL,60559,(630) 682-5402,,41.864293914845,-88.102937116056,census_nonexact
+St Mary Of Gostyn - St Vincent De Paul,444 Wilson Street,Downers Grove,IL,60515,(630) 969-1063,Wednesday 8:00 AM - 11:00 AM,41.799557992001,-87.996152703832,census_exact
+Fish Of Downers Grove,4340 Prince Street,Downers Grove,IL,60515,(630) 964-7776,,41.807814466201,-88.013607477702,census_exact
+Christian Worship Center - Manna House Food Pantry,1330 63rd Street,Downers Grove,IL,60516,(630) 417-2000,The 3rd Sunday of the month 10:00 AM - 12:00 PM,41.772940376749,-88.015995569548,census_exact
+Salvation Army - Oak Brook,1 South 415 Summit Avenue,Oakbrook Terrace,IL,60181,(630) 629-4948,Monday - Friday 9:00 AM - 11:30 AM 1:00 PM - 3:30 PM The 2nd Saturday of the month 9:00 AM - 11:00 AM,41.882166720115,-87.973919252001,census_nonexact
+Catholic Charities Diocese of Joliet - Dupage,3130 Finley Rd,Downers Grove,IL,60515,(630) 495-8008,,41.830339823825,-88.025587379297,census_exact
+York Township Pantry,1502 S. Meyers Road,Lombard,IL,60148,630-620-2400,Monday through Friday 9 AM - 11 AM,41.855115733246,-87.992509392445,census_exact
+Family Outreach Program,1701 N Larkin,Crest Hill,IL,60403,(815) 730-9567,Tuesday 7:00 AM - 9:00 AM,41.553499603816,-88.126005348312,census_nonexact
+Shiloh Baptist Church-Lockport,18101 West Oak Ave.,Lockport,IL,60441,(815) 774-1016,,41.560745018316,-88.051568089341,census_exact
+Fairmont Food Pantry,525 Barry Ave,Lockport,IL,60441,815-723-3577,Thursday 9 - 11 AM,41.557937994876,-88.060739854847,census_exact
+Spanish Community Center Food Pantry,309 N. Eastern Ave,Joliet,IL,60432,(815) 727-3683,Tuesdays 11:00 AM - 2:00 PM,41.530027555362,-88.07504780455,census_exact
+Second Baptist Church Food Pantry,156 S. Joliet Street,Joliet,IL,60436,(815) 726-3731,Thursdays 2:30 PM - 4:00 PM,41.520647528233,-88.084141646174,census_exact
+Morning Star Mission,350 E. Washington Street,Joliet,IL,60433,815-722-5780,"Breakast 7 - 8 AM, Lunch 12 - 1 PM, Dinner 5 - 6 PM, Sunday: Breakfast/Dinner only",41.52417869348,-88.072446055402,census_exact
+Sacred Heart - Family Table Soup Kitchen,329 S. Ottawa Street,Joliet,IL,60436,(815) 722-0295,"Tuesday lunch 12 - 2 PM serving time, closed every July",41.518423145208,-88.082829015141,census_exact
+Grafton Food Pantry,11481 Allison Court,Huntley,IL,60142,(847) 495-0922,,42.154730508838,-88.419805453963,census_exact
+Woodstock Food Pantry,1033 Lake Avenue,Woodstock,IL,60098,(815) 337-0375,"Monday, Wednesday and Friday 9:00 AM - 3:00 PM Requirements on each visit:IdentificationProof of address (Utility bill, etc.)",42.302567276682,-88.431667552747,census_exact
+Woodstock Bible Soup Kitchen,770 E. Kimball Ave,Woodstock,IL,60098,815-338-3006,Sunday 11:30 AM - 1:30 PM lunch is served,42.305518707483,-88.43985526756,census_exact
+Home of the Sparrow,"4209 W Shamrock Ln, Unit B",McHenry,IL,60050,815-271-5444,,42.314859969273,-88.278590072465,census_nonexact
+Turning Point,11019 Rte 19,Woodstock,IL,60098,(815) 338-8081,Monday - Thursday 9:00 AM to 7:30 PM Friday 9:00 AM to 1:00 PM,,,geocode_failed
+Barb Food Mart,1515 S 4th Street,Dekalb,IL,60115,(815) 596-0141,,41.912129057006,-88.753550940888,census_exact
+Salvation Army - Dekalb Area Food Pantry,830 Grove Street,DeKalb,IL,60115,(815) 756-4308,"Monday, Tuesday, Wednesday 9:00 AM to 12:00 PM Thursday 9:00 AM to 12:00 PM; 5:00 PM to 6:45 PM",41.926684783355,-88.744735582875,census_exact
+Sycamore United Methodist Church Food Pantry,160 Johnson Avenue,Sycamore,IL,60178,(815) 895-9113,Monday 12:30 PM - 4:00 PM Extended HoursOn the second Monday of each month 12:00 PM - 7:00 PM,41.988984655485,-88.703960271635,census_exact
+Genoa Area Community Food Hub,415 W. Main Street,Genoa,IL,60135,(815) 761-7313,The 1st and 3rd Mondays of the month 9:00 AM to 11:00 AM The 2nd and 4th Tuesdays of the month 4:30 PM to 6:30 PM,42.097755946233,-88.695798286107,census_exact
+Kirkland Food Pantry,510 W. South Street,Kirkland,IL,60146,(815) 522-3886,Tuesday 12:00 PM - 2:00 PM,42.091708418814,-88.849771408784,census_exact
+Hinckley Area Food Pantry,190 W. Lincoln Hwy,Waterman,IL,60556,(815) 286-7275,,41.769085525108,-88.775069218982,census_nonexact
+Burlington Hampshire Area Food Pantry,147 Mill Avenue,Hampshire,IL,60140,224-400-7130,,42.099711288405,-88.531756399583,census_exact
+Burlington-Hampshire Area Food Pantry,147 Mill Ave,Hampshire,IL,60140,(847) 683-3071,The 3rd Monday of the month 8:30 AM - 10:00 AM,42.099711288405,-88.531756399583,census_exact
+Self Help Closet and Pantry of Des Plaines,600 E. Algonquin Rd.,Des Plaines,IL,60016,(847) 375-1443,,42.03074590035,-87.908938487929,census_exact
+Our Lady of Hope Catholic Church - Food Pantry,9711 W Devon Ave.,Rosemont,IL,60018,(847) 825-4673,Of Distribution:First and third Wednesday of each month 10:00 AM - 2:00 PM,41.995467402025,-87.870882939654,census_exact
+Christ The King - St Vincent DePaul,1501 S. Main Street,Lombard,IL,60148,(630) 629-1717,Monday 11:30 PM - 1:30 PM,41.853932951103,-88.016850028107,census_exact
+Fuel Pantry - College of DuPage,425 Fawell Blvd,Glen Ellyn,IL,60137,(630) 942-3835,,41.844384270503,-88.074198995136,census_exact
+Hosanna! Church Food Pantry,36W925 Red Gate Road,Saint Charles,IL,60175,(630) 584-6434,The 1st and 3rd Tuesday of the month 10:00 AM - 1:00 PM 6:30 PM - 8:00 PM,41.952901174124,-88.338877903562,census_exact
+Zion Evangelical Lutheran Soup Kitchen / Free Dinner,330 Griswold Street,Elgin,IL,60123,(847) 888-2882,Tuesday 5:30 PM - 6:30 PM,42.028529719203,-88.284205308971,census_exact
+Westside Church Of Christ,37w029 Highland Ave,Elgin,IL,60123,(847) 695-1070,1st and 3rd Tuesday of the month 10:00 AM - 12:00 PM,42.047935468449,-88.341612390797,census_exact
+First Congregational UCC Soup Kitchen,256 E. Chicago St.,Elgin,IL,60120,847-741-4045,Wednesday 5:30 - 6:30 PM,42.037285451528,-88.280795998351,census_exact
+Elgin Vineyard Christian Felowship,220 Division Street,Elgin,IL,60120,847-697-8001,Breakfast M - F 6:30 - 7:30 AM,42.038724269376,-88.281889662587,census_exact
+Centro De Informacion,1885 Lin Lor Lane,Elgin,IL,60123,(847) 695-9050,Tuesday,42.037250665487,-88.322964528506,census_exact
+Church Of The Brethren,783 W. Highland Avenue,Elgin,IL,60123,847 741-5124,,42.037556810719,-88.297579025243,census_exact
+All Peoples Interfaith Food Pantry,256 E. Chicago Street,Elgin,IL,60120,(847) 741-2329,Monday - Friday 9:30 AM - 11:30 AM,42.037285451528,-88.280795998351,census_exact
+1st United Methodist Soup Kitchen-Elgin,216 E. Highland Avenue,Elgin,IL,60120,847-741-0038,Monday 5:30 - 6:30 PM,42.038172840497,-88.282228215083,census_exact
+Holy Trinity Lutheran Soup Kettle - Soup Kitchen Only,357 Division Street,Elgin,IL,60120,847-742-2025,,42.03860151173,-88.27771336916,census_exact
+Episcopal Church Of Redeemer Soup Kitchen,40 Center Street,Elgin,IL,60120,(847) 742-2428,Thursdays 5:30 - 6:30 PM,42.037597047841,-88.281107298256,census_exact
+St Pius - St Vincent DePaul Food Pantry,1025 E. Madison Street,Lombard,IL,60148,(630) 627-4526,Monday and Friday 9:30 AM - 11:30 AM Wednesday 10:00 AM - 11:30 AM,41.875058776641,-87.992019745774,census_exact
+St. Mother Guerin Food Pantry,3020 N 76th Ct.,Elmwood Park,IL,60707,(708) 453-2555,"Of Distribution:4:00 PM to 6:00 PM on three Thursdays of the month, call the church to confirm the days.May come once a month for food",41.935400857597,-87.817730680617,census_exact
+Elmwood Park Community Food Pantry,2334 N. 75th Ave.,Elmwood Park,IL,60707,(224) 319-7836,Of Distribution:Saturdays 10:00 AM 12:00 PM,41.922056935761,-87.813605864702,census_exact
+Elmer Wolf Community Center - Food Pantry,2607 N. Thatcher Avenue,River Grove,IL,60171,(708) 453-1818,Tuesdays and Thursdays from 9:00 AM to 11:00 AM Eligibility and,41.926748242035,-87.835612995317,census_exact
+Evanston Vineyard Food Pantry,2495 Howard Street,Evanston,IL,60202,(847) 328-4544,Wednesday 6:00 PM - 7:00 PM We provide groceries for those in need.Guests can come twice a month. State ID required for registration and check in,42.01920612844,-87.708586957642,census_exact
+Wilmette Food Pantry at Trinity United Methodist Church,1024 Lake Ave.,Wilmette,IL,60091,(847) 251-7333,Every Tuesday from 10:00 AM - 10:30 AM,42.078893408815,-87.70340990888,census_exact
+Peace Community Church,21300 S LaGrange Road,Frankfort,IL,60423,(815) 469-2868,,41.502685344357,-87.85479117341,census_nonexact
+Frankfort Township Food Pantry,11000 W Lincoln Highway,Frankfort,IL,60423,(815) 806-2761,Monday through Friday 8:30 AM to 2:00 PM by appointment onlyEvery 2nd Saturday 8:30 AM to 12:00 PM by appointment onlyCommunity Service Hours are available through hosting a foo...,41.5066268,-87.8343117,nominatim_fallback
+Christ's Mission Church,22811 S. Cedar Road,Manhattan,IL,60442,(815) 485-2059,3rd Saturday of the month 9:30 AM - 11:30 AM,41.471537376869,-87.964299983855,census_exact
+New Lenox Township Food Pantry,1080 South Cedar Road,New Lenox,IL,60451,(815) 717-6221,8:30 AM - 12:00 PM and 1 PM - 4 PM Registered residents can get a bag of groceries per week.New Lenox Township Food Pantry is a non - profit organization and always appreciates...,41.495400410703,-87.965126958138,census_exact
+Tinley Park Food Pantry,6875 173rd Place,Tinley Park,IL,60477,(708) 614-7739,Wednesdays from 8:00 AM until 1:30 PM Closed for lunch from 12:00 PM to 12:30 PM,41.575825627823,-87.787062173793,census_exact
+St. Jude Caritas Food Pantry,241 West Second Avenue,New Lenox,IL,60451,(815) 485-8049,Friday 11:00 AM to 12:00 PM St. Jude also appreciate any donations and are always willing to help out those in need. They have a needs list of foods for donation,41.509953648237,-87.969036292442,census_exact
+"Together We Cope - Feed The People, Man!",17010 South Oak Park Avenue,Tinley Park,IL,60477,(708) 633-5040,,41.582136550284,-87.784645939841,census_nonexact
+Crossroads Community Church Pantry,1501 South Gougar Road,New Lenox,IL,60451,(815) 462-7700,The 4th Saturday of the month 8:30 AM,41.495819073967,-88.003877505996,census_nonexact
+New Life Church-New Lenox,500 S. Gougar Rd.,New Lenox,IL,60451,815-462-0202,"3rd Wednesday 4 - 5 PM, serving anyone",41.5109109,-88.0043855,nominatim_fallback
+Feeding Northwest DuPage St Mary's,163 Garden Street,West Chicago,IL,60185,630-293-4958,"Wednesday, Thursday &, Friday 10 AM - 1 PM, Saturday 9 AM - Noon",41.88572006282,-88.200220499511,census_exact
+Bread of Life,450 E Roosevelt Rd.,West Chicago,IL,60185,(630) 791-5297,The 4th Saturday of the month 9:00 AM - 11:00 AM Other dates are by appointment only,41.863945194142,-88.200470855423,census_exact
+Glen Ellyn Food Pantry,493 Forest Avenue,Glen Ellyn,IL,60137,(630) 469-8668,Tuesday and Friday 9:00 AM - 11:00 AM and 1:00 PM - 3:00 PM Thursday 1:00 PM - 3:00 PM,41.877542661951,-88.064992799436,census_exact
+People's Resource Center,201 S. Naperville Road,Wheaton,IL,60187,(630) 682-5402,"Monday, Tuesday &, Thursday 8:30 AM - 11:15 AM; 1:00 PM - 2:45 PM Wednesday 6:00 PM - 8:00 PM Saturday 9:00 AM - 11:45 AM",41.864293914845,-88.102937116056,census_nonexact
+Wildwood Presbyterian Church Food Pantry,18630 W. Old Gages Lake Rd.,Grayslake,IL,60030,(847) 223-7300,,42.355652348716,-87.995681335518,census_exact
+Warren Township,17801 W. Washington Street,Gurnee,IL,60031,(847) 244-1101,Monday - Friday 8:00 AM - 4:00 PM,42.36398792538,-87.978293828163,census_nonexact
+Avon Cares Food Pantry,25519 W. Highway 134,Ingleside,IL,60041,(847) 912-9278,Monday 9:00 AM - 1:00 PM Wednesday 9:00 AM - 1:00 PM Friday 9:00 AM - 1:00 PM You must arrive 15 minutes prior to closing to receive food,42.368053830936,-88.130743594239,census_exact
+Grant Township Food Pantry,26725 W. Molidor Road,Ingleside,IL,60041,(847) 740-2233,Monday - Friday 8:30 AM - 4:00 PM,42.346774680276,-88.154918904289,census_exact
+Christian Faith Fellowship-Gurnee,1730 E. Washington Street,Waukegan,IL,60085,847-244-2332,2nd and 4th Saturday 10 - 2 PM,42.359746372749,-87.853751455411,census_nonexact
+Waukegan Baptist Bible Church,1500 Sunset Avenue,Waukegan,IL,60087,(847) 336-8260,The 2nd and 4th Saturday 8:00 AM - 10:00 AM,42.3920240,-87.8703897,nominatim_fallback
+Catholic Charities Lake Co. Food Pantry,671 S. Lewis Avenue,Waukegan,IL,60085,847-782-4166,"Monday - Friday, 9:30 AM - 3 PM, closed all federal holidays",42.348188565555,-87.855713431225,census_exact
+St Anastasia Food Pantry,624 Douglas Avenue,Waukegan,IL,60085,(847) 623-2875,Thursday 9:00 AM - 11:00 AM Covid - 19 Soup Kitchen Hours:Monday 5:30 PM - 6:30 PM Carryout Only,42.376497040747,-87.838524914934,census_exact
+Community Christian Church Food Pantry,1400 Yorkhouse Road,Waukegan,IL,60087,847-662-8887,"Tuesday 9 AM - Noon, closed all federal holidays",42.410137363937,-87.848225732785,census_nonexact
+Hanover Township Pantry,7431 Astor Ave,Hanover Park,IL,60133,(630) 540-9085,"Monday 11:00 AM - 3:00 PM Tuesday 1:00 PM - 6:00 PM Wednesday, Thursday, Friday, and Saturday 11:00 AM - 3:00 PM",42.0076623083,-88.158738688868,census_exact
+Wonder Lake Church Of God,4010 Westwood Drive,Wonder Lake,IL,60097,815-653-9980,24/7 - On call - Call first. Closed Sunday,42.385135696892,-88.365162399239,census_exact
+Wonder Lake Neighbors Food Pantry Ministry of Nativity Lutheran Church,3506 E. Wonder Lake Rd.,Wonder Lake,IL,60097,(815) 355-5459,"Wednesdays 9:00 AM - 12:00 PM Donations can be made online or by mailing checks to PO Box 293, Wonder Lake, IL 60097",42.376563130762,-88.345055928845,census_exact
+Moraine Township Food Pantry,777 Central Avenue,Highland Park,IL,60035,847-432-3240,Tuesday and Thursday 9:00 AM - 3:00 PM,42.183757219718,-87.804896438637,census_exact
+Church of the Holy Spirit - Food Pantry,400 E. Westminster Road,Lake Forest,IL,60045,(847) 235-1107,"Of Distribution:Tuesday 4:00 to 6:00 PM Thursday 2:00 to 4:00 PM If the hours aren't convenient, you may call their 24/7 food pantry hotline (847) 235 - 1107 and schedule a time...",42.254020111624,-87.837529935473,census_nonexact
+Midwest Veterans Closet Food and Nutrition Resource Center,2323 Green Bay Road,North Chicago,IL,60064,(847) 354-2108,Monday through Thursday 9:30 AM to 4:00 PM Friday 9:30 AM - 3:00 PM,42.317064079687,-87.86519437,census_exact
+Midwest Veterans Closet Food & Nutrition Resource Center,2323 Green Bay Road,North Chicago,IL,60064,(847) 354-2108,Monday - Friday 10:00 AM - 12:00 PM or by appointment,42.317064079687,-87.86519437,census_exact
+Emmanuel Faith Bible Food Pantry,1840 Lincoln Street,North Chicago,IL,60064,847-473-4854,"Thursday 5:30 PM - 7:30 PM, closed all federal holidays",42.326097967547,-87.842646234949,census_exact
+Trinity Charities Inc. Food Pantry,927 N Plum Grove Road,Schaumburg,IL,60173,(847) 264-4660,Saturday 10:00 AM to 1:00 PM Emergency Food Hours (by appointments only) Tuesdays to Friday 1:00 PM to 4:00 PM,42.045928875233,-88.059975989774,census_exact
+Cornerstone - Faith Harvest Food Pantry,3851 W. 50 S.,Morocco,IN,47963,(219) 285-2691,Monday Tuesday Wednesday Thursday 9 AM - Noon; Last Saturday of month 9 AM - Noon; must have appointment,40.991719141968,-87.466352821387,census_exact
+Newton County Community Services,108 E. State Street,Morocco,IN,47963,(219) 285-2246,Wednesday 8:30 AM - 11:00 AM (Closed for lunch )1:00 PM - 3:00 PM,40.946197594441,-87.454568185785,census_exact
+True Tabernacle Christian,1220 Pawnee St.,Joliet,IL,60433,815-726-3688,4th Saturday 11 AM - 2 PM,41.501814769756,-88.057927729397,census_exact
+Salvation Army Joliet Food Pantry,300 Third Ave,Joliet,IL,60433,(815) 726-4834,,41.518779937125,-88.074223632207,census_exact
+St. John Lutheran Church Food Pantry,2650 Plainfield Road,Joliet,IL,60435,(815) 439-2320,Saturday 8:30 AM,41.574925283117,-88.155394198857,census_exact
+Immanuel Lutheran/Good Samaritan Food Pantry,16060 Lindenwood Road,Lindenwood,IL,61049,(815) 393-4500,First and third Saturdays of the month 9:00 AM - 11:00 AM,42.058220173558,-89.036406226447,census_nonexact
+Life Church Food Pantry South Campus,4312 20th Street,Rockford,IL,61109,(815) 623-7625,Thursdays 9:00 AM - 11:00 AM,42.217969465745,-89.057445432489,census_exact
+St Joseph's Church,112 N. Milwaukee Avenue,Libertyville,IL,60048,847-362-2073,"Monday &, Thursday 11:30 AM - 1:30 PM",42.283185963677,-87.953298447514,census_exact
+First Presbyterian Church,219 W. Maple Avenue,Libertyville,IL,60048,847-362-2174,3rd Saturday every month beginning at 8 AM,42.284908701934,-87.95572209544,census_exact
+Illinois Valley Food Pantry,122 Wright Street,LaSalle,IL,61301,(815) 224-3658,Monday 9:00 AM - 12:00 PM Wednesday 3:00 PM - 6:00 PM Friday 9:00 AM - 12:00 PM,41.328148054484,-89.098141045949,census_nonexact
+Five Loaves and Two Fish,235 E. Lundy Lane,Leland,IL,60531,(877) 786-4822,2nd Saturday of the month 9:00 AM - 11:00 AM No financial requirements. No residency requirements,41.613111329186,-88.796361228105,census_exact
+Our Sharing Food Pantry,235 S. Green Street,Somonauk,IL,60552,(815) 498-3667,Thursday 8:30 AM - 10:30 AM,41.634727752526,-88.68413530536,census_nonexact
+The Store At Harvest Chapel,725 S. County Line Road,Sandwich,IL,60548,815-786-8669,2nd and 4th Saturday 9 - 11 AM,41.631286575809,-88.627279980617,census_exact
+Helmar Lutheran Church Pantry,11935 Lisbon Road,Newark,IL,60541,(815) 695-5489,2nd Friday of the month 5:00 PM - 7:00 PM 4th Monday of the month 3:00 PM - 5:00 PM,41.546211023817,-88.483889753731,census_exact
+Kendall County Community Pantry,208 Beaver Street,Yorkville,IL,60560,(630) 553-0473,"Thursday 2:00 PM - 6:00 PM Early access for Seniors, Disabled, & Veterans.Hours:12:00 PM - 2:00 PM",41.630852414639,-88.445691795524,census_exact
+Marseilles Food Pantry,200 Broadway Street,Marseilles,IL,61341,(815) 579-8922,First and Third Tuesday of every month 8:30 AM - 10:30 AM Additional Services:Charity on Wheels van on the 3rd Tuesday of each month at 10:00 AM with non - food items.You must r...,41.327260874764,-88.709144682006,census_exact
+OrlandTownship Food Pantry,14807 S Ravinia Ave.,Orland Park,IL,60462,(708) 403-4222,"Monday through Friday 9:00 AM to 4:00 PM To continue assisting families in our community, the Food Pantry accepts donations of canned vegetables, soups, fruits and tuna, as well...",41.621221435457,-87.856642959852,census_exact
+Lockport Fish Pantry,604 E. 9th Street,Lockport,IL,60441,815-588-3543,"Monday, Wednesday and Friday 8:30 - 11:45 AM",41.587452567667,-88.049699880727,census_exact
+The Chapel of Libertyville Mobile Food Pantry,1730 Lewis Avenue,North Chicago,IL,60064,(847) 814-3396,,42.328124825802,-87.856019638478,census_exact
+St. Bridget Cupboard - St. Bridget Catholic Church,600 Clifford Avenue,Loves Park,IL,61111,(815) 633-6311,,42.317894613449,-89.053503695249,census_exact
+Helping Hands Food Pantry,7620 Elm Avenue,Machesney Park,IL,61115,(815) 633-1504,The 1st & 3rd Saturday of the month 10:00 AM - 12:00 PM The 2nd Thursday of the month 6:00 PM - 7:00 PM The 4th Thursday of the month 6:00 PM - 7:00 PM,42.33430485487,-89.046321919133,census_exact
+Christian Union Food Pantry,1705 Kilburn Ave.,Rockford,IL,61101,815-963-3808,Thursday 10:00 AM - 12:00 PM Closed holidays.NOTE: This food pantry MAY be closed. We have not been able to confirm,42.291243026833,-89.104157253287,census_exact
+Emmanuel Lutheran Church - Food Pantry,920 3rd Avenue,Rockford,IL,61104,(815) 963-4815,Every Friday: 9:30 AM to 11:30 AM Closed on holidays,42.263770459609,-89.083413494891,census_exact
+Rockford Rescue Mission,715 W. State St.,Rockford,IL,61102,(815) 965-5332,,42.273681778772,-89.100343315452,census_exact
+Grounds For Life Soup Kitchen,714 3rd Ave,Rockford,IL,61104,815-975-7949,"Monday - Sunday, Doors open 6:00 AM - Meal Service 7:30 AM - 8:30 AM",42.26376308279,-89.086423055583,census_exact
+Harrison Bible Baptist Church,11878 Genesee Street,Rockton,IL,61072,(815) 629-2425,Wednesday 9:00 AM - 3:00 PM Weekends on an emergency basis,42.426214703403,-89.193688089339,census_nonexact
+Grace Community Church Food Pantry Streator,1634 N Illinois Rt 23,Streator,IL,61364,(815) 672-7700,Wednesday 9:00 AM - 12:00 AM,41.168041020247,-88.835808698854,census_nonexact
+Fish of Mchenry Food Pantry,3703 N. Richmond Road,McHenry,IL,60051,(815) 344-4717,"Tuesday and Thursday 9:30 - 11:30 AM, closed all federal holidays",42.380912659635,-88.27220400317,census_exact
+Helping Hands Food Pantry,2502 Spring Ridge Drive,Spring Grove,IL,60081,(815) 245-7345,Tuesday and Thursday 3:30 PM - 6:30 PM Closed all federal holidays,42.434227222808,-88.245862745343,census_nonexact
+Hall Township Food Pantry,500 NTerry Street,Spring Valley,IL,61362,(815) 663-2085,,41.328652239004,-89.203323154818,census_nonexact
+Putnam County Food Pantry,103 North Church Street,Granville,IL,61326,(815) 339-6480,Saturday 8:30 AM - 10:30 AM,41.262867681913,-89.226280381292,census_nonexact
+Life Spring Community Church,1473 Wood Farm Road,Plainfield,IL,60544,(815) 436-7633,2nd and 4th Thursday 3:30 PM - 5:30 PM,,,geocode_failed
+New Life Community Church - BREAD OF LIFE,1144 S. Lincoln Ave.,Montgomery,IL,60538,(630) 897-6810,Sunday 9:00 AM - 9:45 AM The Second and Fourth Wednesday of Month 6:30 PM - 8:30 PM,41.733526167779,-88.327493264597,census_exact
+Harvest Baptist Food Pantry,5315 Douglas Road,Oswego,IL,60543,(630) 554-3858,The 4th Friday of the month 1:30 PM - 2:30 PM,41.646530816931,-88.307956933117,census_exact
+Mt. Moriah Christian Center Food Pantry,523 10th Street,North Chicago,IL,60064,847-473-5683,"Tuesday 10 AM - Noon, closed all federal holidays",42.341221532727,-87.836706148173,census_exact
+Saint Mary's Food Pantry,401 E. Water St,Pontiac,IL,61764,(815) 844-3663,"Thursdays 12:00 PM - 3:00 PM Additional Services:Food pass - outClothing roomTransportation, call 800 - 525 - 2454 to schedule a ride",40.878715669831,-88.625204278663,census_exact
+Home Sweet Home Mission - Bread for LIfe Co-op,303 E. Oakland Avenue,Bloomington,IL,61701,(309) 828-7356,,40.473767903212,-88.990274939191,census_exact
+St. Vincent de Paul-Holy Trinity Food and Clothing Pantry,705 N. Roosevelt Street.,Bloomington,IL,61701,(309) 829-9611,Mondays from 9:00 AM - 12:00 PM,40.484584479044,-88.996657111225,census_nonexact
+Old Stone Church Food Pantry,101 East Union Street,Rockton,IL,61072,(815) 624-6212,"Thursdays 9:00 AM - 11:00 AM Serves: Rockton, Roscoe, Harrison, Durand, Shirland, and S. Beloit",42.455578427044,-89.07238061016,census_exact
+Durand Area Food Pantry,408 North Center St. (Alley Entrance),Durand,IL,61024,(815) 985-1805,"Monday 3:00 PM - 5:00 PM Saturday, 3rd Week of Month 8:30 AM - 10:30 AM",42.436050557271,-89.332025923571,census_nonexact
+Caritas Beloit Food Pantry,2840 Prairie Ave.,Beloit,WI,53511,(608) 362-4403,"Monday, Tuesday, Wednesday and Thursday 10:00 AM - 2:15 PM Donation Drop - offs Hours:Monday, Tuesday, Wednesday, Thursday and Friday 10:00 AM - 2:15 PM Friday 10:00 AM - 3:00 P...",42.550761414868,-89.011669049096,census_exact
+South Elgin Food Pantry,400 W. Spring Street,South Elgin,IL,60177,847-931-0563,1st and 3rd Wednesday 9:30 AM - Noon,41.995009672309,-88.300330751098,census_exact
+Loaves & Fishes Food Pantry,715 Walworth Street,Genoa City,WI,53128,(262) 279-0088,,42.498186011228,-88.33139886147,census_exact
+Wyanet United Methodist Food Pantry,112 W. Main Street,Wyanet,IL,61379,(815) 699-2647,Thursday 4:00 PM - 6:00 PM,41.365357156844,-89.584391709809,census_exact
+Christian Faith Fellowship,1727 27th Street,Zion,IL,60099,(847) 731-0700,Tuesday 11:00 AM - 1:00 PM Closed all federal holidays,42.446097331185,-87.834660658153,census_exact
+Abiding Love Food Pantry at Christian Assembly of God,2929 Bethel Boulevard,Zion,IL,60099,(847) 872-3541,,42.442123462511,-87.833409041688,census_exact
+The UMMA Center Food Pantry,841 Grand Ave.,Waukegan,IL,60085,(224) 480-4320,Wednesday 11:00 AM - 3:00 PM People can come once a month for food.Located in Grand Ave. & Jackson in Waukegan,42.366397845015,-87.842091128963,census_exact
+Shiloh Baptist Church Food Pantry,800 S. Genesee Street,Waukegan,IL,60085,(847) 662-6325,Saturday 10:00 AM - 12:00 PM,42.345014053331,-87.832655386117,census_exact
+Shiloh Baptist Church Soup Kitchen,800 S. Genesee Street,Waukegan,IL,60085,(847) 662-6325,Wednesday 4:00 PM - 6:00 PM,42.345014053331,-87.832655386117,census_exact
+North Shore Church Christ Soup Kitchen,326 Julian Street,Waukegan,IL,60085,847-623-9727,Saturday 11 AM - 1 PM and Sunday breakfast 8 - 9:30 AM,42.36526600274,-87.8328625207,census_exact
+Most Blessed Trinity - Holy Family Food Pantry,912 8th Street,Waukegan,IL,60085,(847) 623-2112,Tuesday and Wednesday 10:00 AM - 1:00 PM Closed all federal holidays,42.344797374624,-87.842348043343,census_exact
+Holy Family Food Pantry,914 8th Street,Waukegan,IL,60085,(847) 623-2112,Tuesday and Wednesday 10:00 AM - 1:00 PM,42.344797374626,-87.842373440464,census_exact
+Greater Faith Church Food Pantry,565 Powell Avenue,Waukegan,IL,60085,847-244-4400,Wednesday 10 AM - Noon,42.350810981361,-87.841023886015,census_exact
+God's Hand Extended Mercy Mission,1017 Judge Ave,Waukegan,IL,60085,(847) 244-0660,Monday - Friday 12 - 3 PM SundayBy appointment,42.374741199306,-87.851560349231,census_exact
+God's Hand Extended Mercy Soup Kitchen,317 S. Genesee St.,Waukegan,IL,60079,847-244-0660,"Monday - Friday 12 - 3 PM, Sunday by appointment",42.354888364411,-87.830638320597,census_nonexact
+Christ Church Community Meal,410 Grand Avenue,Waukegan,IL,60085,847-662-7081,Sunday 2 - 3 PM,42.363833647391,-87.834047745431,census_exact
+C.O.O.L. Food Pantry,800 W. Glen Flora Ave,Waukegan,IL,60085,(847) 662-1230,,42.377539368989,-87.840413698169,census_exact
+First United Methodist Soup Kitchen,128 N Martin Luther King Jr Av,Waukegan,IL,60085,847-623-2433,Tuesday 5:30 PM - 6:30 PM,42.361331100974,-87.833952845822,census_exact
+Church Of Joy - Food Pantry,1312 27th Street,Zion,IL,60099,847-731-2117 Ex,"By appointment Tuesday - Friday, 10 AM - 5 PM",42.446156793924,-87.827157913227,census_exact
+Shalom Center of the Interfaith Network Pantry and Soup Kitchen,8043 Sheridan Road,Kenosha,WI,53143,(262) 925-8755,,42.557693783122,-87.825286403287,census_exact
