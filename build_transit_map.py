@@ -120,7 +120,12 @@ def main():
         names = sorted(set(f"{row['agency']} — {row['display_name']}" for _, row in close.iterrows()))
         nearby_lines_per_pantry.append(names)
 
-    m = folium.Map(location=[41.85, -87.85], zoom_start=9, tiles="CartoDB positron")
+    m = folium.Map(location=[41.85, -87.85], zoom_start=9, tiles=None)
+    folium.TileLayer(
+        tiles="https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+        attr="Tiles &copy; Esri &mdash; Esri, DeLorme, NAVTEQ",
+        name="Light gray basemap",
+    ).add_to(m)
 
     add_transit_layer(m, pace, "Pace Bus Routes", weight=2, opacity=0.55, show=False)
     add_transit_layer(m, metra, "Metra Rail Lines", weight=4, opacity=0.85, show=True)
@@ -176,6 +181,11 @@ def main():
             hours, phone number, and whether it's within a {WALK_DISTANCE_MILES}-mile walk of a
             transit line. Click any transit line for its current fare and a link to the official
             schedule.
+        </p>
+        <p style="margin: 0 0 8px; font-size: 0.8rem; line-height: 1.4; background: #FFF4D6; border-left: 3px solid #C98A00; padding: 6px 8px;">
+            <strong>Call ahead before you go.</strong> Pantry hours and details were gathered in July 2026 from
+            <a href="https://www.foodpantries.org/" style="color: #753918;" target="_blank" rel="noopener">FoodPantries.org</a>
+            and may have changed.
         </p>
         <p style="margin: 0; font-size: 0.78rem; color: #555;">
             By Brian Bergstrom &middot;
